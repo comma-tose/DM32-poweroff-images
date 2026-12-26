@@ -6,3 +6,5 @@ All images are in the format of 400x240x1-bit bitmaps, as that is what is [requi
 I made them with [this tool](https://www.bitmapeditor.com/1-bit-bmp), this isn't an endorsement but I'm sure someone is curious. All images were drawn by me.
 
 Feel free to use them for whatever, they are [public domain](https://github.com/comma-tose/DM32-poweroff-images/blob/main/LICENSE) (But I would prefer if you don't train AI off of them).
+
+This repository is closed to pull requests and issues. I'm just sharing my images, not making a full project.
